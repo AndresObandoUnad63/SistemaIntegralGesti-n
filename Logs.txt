@@ -1,0 +1,150 @@
+
+======================================================================
+  SESIÓN INICIADA: 2026-05-12 02:06:11
+  Sistema: Software FJ — Gestión de Servicios
+======================================================================
+
+[2026-05-12 02:06:11] [INFO    ] [GestorClientes] Gestor de clientes inicializado
+[2026-05-12 02:06:11] [EXITO   ] [Cliente] ✓ Cliente creado: Ana García (736FE1FA)
+[2026-05-12 02:06:11] [INFO    ] [OPERACION] REGISTRAR_CLIENTE | id=736FE1FA, nombre=Ana García, tipo=vip
+[2026-05-12 02:06:11] [INFO    ] [GestorServicios] Gestor de servicios inicializado
+[2026-05-12 02:06:11] [EXITO   ] [Servicio] ✓ Servicio creado: Sala A (A0BC57DD)
+[2026-05-12 02:06:11] [INFO    ] [OPERACION] REGISTRAR_SERVICIO | id=A0BC57DD, nombre=Sala A, tipo=Reserva de Sala
+[2026-05-12 02:06:11] [INFO    ] [GestorReservas] Gestor de reservas inicializado
+[2026-05-12 02:06:11] [EXITO   ] [Reserva] ✓ Reserva FFC24DE4 creada: Ana García → Sala A (2.0h)
+[2026-05-12 02:06:11] [INFO    ] [OPERACION] CREAR_RESERVA | id=FFC24DE4, cliente=Ana García, servicio=Sala A, horas=2.0
+[2026-05-12 02:06:11] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-12 02:06:11] [INFO    ] [Reserva] Reserva FFC24DE4: PENDIENTE → CONFIRMADA | Confirmada por usuario
+[2026-05-12 02:06:11] [EXITO   ] [Reserva] ✓ Reserva FFC24DE4 confirmada: Ana García — Sala A
+[2026-05-12 02:06:11] [INFO    ] [Reserva] Reserva FFC24DE4: CONFIRMADA → EN_PROCESO | Servicio iniciado
+[2026-05-12 02:06:11] [INFO    ] [Reserva] Reserva FFC24DE4: EN_PROCESO → COMPLETADA | Servicio completado satisfactoriamente
+[2026-05-12 02:06:11] [EXITO   ] [Reserva] ✓ Reserva FFC24DE4 completada. Total: $342,720
+
+======================================================================
+  SESIÓN INICIADA: 2026-05-11 21:45:50
+  Sistema: Software FJ — Gestión de Servicios
+======================================================================
+
+[2026-05-11 21:45:50] [INFO    ] [GestorClientes] Gestor de clientes inicializado
+[2026-05-11 21:45:50] [INFO    ] [GestorServicios] Gestor de servicios inicializado
+[2026-05-11 21:45:50] [INFO    ] [GestorReservas] Gestor de reservas inicializado
+[2026-05-11 21:45:51] [INFO    ] [Sistema] ═══ INICIO DE SIMULACIÓN DE OPERACIONES ═══
+[2026-05-11 21:45:51] [EXITO   ] [Cliente] ✓ Cliente creado: Ana García López (6C2A74B3)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_CLIENTE | id=6C2A74B3, nombre=Ana García López, tipo=vip
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-1 Registro cliente OK: Ana García López
+[2026-05-11 21:45:51] [EXITO   ] [Cliente] ✓ Cliente creado: Carlos Mendoza (11970152)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_CLIENTE | id=11970152, nombre=Carlos Mendoza, tipo=natural
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-1 Registro cliente OK: Carlos Mendoza
+[2026-05-11 21:45:51] [EXITO   ] [Cliente] ✓ Cliente creado: Inversiones XYZ (84C45240)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_CLIENTE | id=84C45240, nombre=Inversiones XYZ, tipo=juridico
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-1 Registro cliente OK: Inversiones XYZ
+[2026-05-11 21:45:51] [EXITO   ] [Cliente] ✓ Cliente creado: María Torres (51B0D0DA)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_CLIENTE | id=51B0D0DA, nombre=María Torres, tipo=natural
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-1 Registro cliente OK: María Torres
+[2026-05-11 21:45:51] [WARNING ] [Simulacion] ⚠ OP-2 Cliente inválido capturado: [ERR_DATOS_CLIENTE] Dato inválido en campo 'email': valor='email_invalido' — Formato de email inválido
+[2026-05-11 21:45:51] [WARNING ] [Simulacion] ⚠ OP-3 Duplicado capturado: [ERR_CLIENTE_DUPLICADO] Ya existe un cliente registrado con el email 'ana.garcia@empresa.co'.
+[2026-05-11 21:45:51] [EXITO   ] [Servicio] ✓ Servicio creado: Sala Ejecutiva A (C22AEAA4)
+[2026-05-11 21:45:51] [EXITO   ] [Servicio] ✓ Servicio creado: Sala Pequeña B (F07DF9D7)
+[2026-05-11 21:45:51] [EXITO   ] [Servicio] ✓ Servicio creado: Laptops Premium (31C77C54)
+[2026-05-11 21:45:51] [EXITO   ] [Servicio] ✓ Servicio creado: Proyectores HD (59BB9980)
+[2026-05-11 21:45:51] [EXITO   ] [Servicio] ✓ Servicio creado: Asesoría Legal (B4B7C768)
+[2026-05-11 21:45:51] [EXITO   ] [Servicio] ✓ Servicio creado: Consultoría TI (E19E1E7B)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_SERVICIO | id=C22AEAA4, nombre=Sala Ejecutiva A, tipo=Reserva de Sala
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-4 Servicio creado: Sala Ejecutiva A
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_SERVICIO | id=F07DF9D7, nombre=Sala Pequeña B, tipo=Reserva de Sala
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-4 Servicio creado: Sala Pequeña B
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_SERVICIO | id=31C77C54, nombre=Laptops Premium, tipo=Alquiler de Equipo
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-4 Servicio creado: Laptops Premium
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_SERVICIO | id=59BB9980, nombre=Proyectores HD, tipo=Alquiler de Equipo
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-4 Servicio creado: Proyectores HD
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_SERVICIO | id=B4B7C768, nombre=Asesoría Legal, tipo=Asesoría Especializada
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-4 Servicio creado: Asesoría Legal
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] REGISTRAR_SERVICIO | id=E19E1E7B, nombre=Consultoría TI, tipo=Asesoría Especializada
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-4 Servicio creado: Consultoría TI
+[2026-05-11 21:45:51] [WARNING ] [Simulacion] ⚠ OP-5 Parámetro inválido capturado: [ERR_PARAM_SERVICIO] Parámetro inválido 'tipo_equipo': valor='computador_inexistente' — Opciones: laptop, proyector, camara, impresora, servidor, tablet
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 155F03EC creada: Ana García López → Sala Ejecutiva A (3.0h)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] CREAR_RESERVA | id=155F03EC, cliente=Ana García López, servicio=Sala Ejecutiva A, horas=3.0
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-6..10 Reserva creada: 155F03EC
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 6D955E75 creada: Carlos Mendoza → Laptops Premium (2.0h)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] CREAR_RESERVA | id=6D955E75, cliente=Carlos Mendoza, servicio=Laptops Premium, horas=2.0
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-6..10 Reserva creada: 6D955E75
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 197DA5D3 creada: Inversiones XYZ → Asesoría Legal (2.0h)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] CREAR_RESERVA | id=197DA5D3, cliente=Inversiones XYZ, servicio=Asesoría Legal, horas=2.0
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-6..10 Reserva creada: 197DA5D3
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 6B85D6C1 creada: María Torres → Sala Pequeña B (1.5h)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] CREAR_RESERVA | id=6B85D6C1, cliente=María Torres, servicio=Sala Pequeña B, horas=1.5
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-6..10 Reserva creada: 6B85D6C1
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 078E3A77 creada: Ana García López → Consultoría TI (1.0h)
+[2026-05-11 21:45:51] [INFO    ] [OPERACION] CREAR_RESERVA | id=078E3A77, cliente=Ana García López, servicio=Consultoría TI, horas=1.0
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP-6..10 Reserva creada: 078E3A77
+[2026-05-11 21:45:51] [INFO    ] [Reserva] Reserva 155F03EC: PENDIENTE → CONFIRMADA | Confirmada por usuario
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 155F03EC confirmada: Ana García López — Sala Ejecutiva A
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ Reserva confirmada: 155F03EC
+[2026-05-11 21:45:51] [INFO    ] [Reserva] Reserva 6D955E75: PENDIENTE → CONFIRMADA | Confirmada por usuario
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 6D955E75 confirmada: Carlos Mendoza — Laptops Premium
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ Reserva confirmada: 6D955E75
+[2026-05-11 21:45:51] [INFO    ] [Reserva] Reserva 197DA5D3: PENDIENTE → CONFIRMADA | Confirmada por usuario
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 197DA5D3 confirmada: Inversiones XYZ — Asesoría Legal
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ Reserva confirmada: 197DA5D3
+[2026-05-11 21:45:51] [INFO    ] [Reserva] Reserva 155F03EC: CONFIRMADA → EN_PROCESO | Servicio iniciado
+[2026-05-11 21:45:51] [INFO    ] [Reserva] Reserva 155F03EC: EN_PROCESO → COMPLETADA | Servicio completado satisfactoriamente
+[2026-05-11 21:45:51] [EXITO   ] [Reserva] ✓ Reserva 155F03EC completada. Total: $614,040
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP Reserva completada: 155F03EC
+[2026-05-11 21:45:51] [INFO    ] [Reserva] Reserva 6B85D6C1: PENDIENTE → CANCELADA | Cancelación de prueba
+[2026-05-11 21:45:51] [WARNING ] [Reserva] ⚠ Reserva 6B85D6C1 cancelada: Cancelación de prueba
+[2026-05-11 21:45:51] [EXITO   ] [Simulacion] ✓ OP Reserva cancelada: 6B85D6C1
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [WARNING ] [Simulacion] ⚠ OP-11 Duración inválida capturada: [ERR_DURACION] Duración inválida: 50.0 horas. Debe estar entre 0.5 y 24.0 horas.
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [WARNING ] [Simulacion] ⚠ OP-12 Servicio no disponible: [ERR_SERVICIO_NO_DISPONIBLE] El servicio 'Consultoría TI' no está disponible. Razón: El servicio está marcado como no disponible
+[2026-05-11 21:45:51] [ERROR   ] [GestorReservas] ✗ Error inesperado al crear reserva
+           DETALLE: SistemaError: [ERR_SISTEMA] Error crítico en componente 'Reserva.__init__': [ERR_CALCULO] Error de cálculo: calcular_costo_con_iva: [ERR_CAPACIDAD_EXCEDIDA] Capacidad excedida para 'Sala Pequeña B': máximo=4, solicitado=20.
+           TRAZA:
+Traceback (most recent call last):
+  File "c:\Users\usuario\Downloads\Archivo principal\Servicio.py", line 148, in calcular_costo_con_iva
+    subtotal = self.calcular_costo(duracion_horas, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\usuario\Downloads\Archivo principal\Servicio.py", line 289, in calcular_costo
+    raise CapacidadExcedidaError(self._nombre, self._max_personas, num_personas)
+Excepciones.CapacidadExcedidaError: [ERR_CAPACIDAD_EXCEDIDA] Capacidad excedida para 'Sala Pequeña B': máximo=4, solicitado=20.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\usuario\Downloads\Archivo principal\Reserva.py", line 93, in __init__
+    self._calcular_costo_interno()
+  File "c:\Users\usuario\Downloads\Archivo principal\Reserva.py", line 170, in _calcular_costo_interno
+    desglose = self._servicio.calcular_costo_con_descuento(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\usuario\Downloads\Archivo principal\Servicio.py", line 174, in calcular_costo_con_descuento
+    resultado = self.calcular_costo_con_iva(duracion_horas, tasa_iva, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\usuario\Downloads\Archivo principal\Servicio.py", line 161, in calcular_costo_con_iva
+    raise CalculoError(f"calcular_costo_con_iva: {e}") from e
+Excepciones.CalculoError: [ERR_CALCULO] Error de cálculo: calcular_costo_con_iva: [ERR_CAPACIDAD_EXCEDIDA] Capacidad excedida para 'Sala Pequeña B': máximo=4, solicitado=20.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\Users\usuario\Downloads\Archivo principal\Reserva.py", line 373, in crear
+    reserva = Reserva(cliente, servicio, duracion_horas,
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\usuario\Downloads\Archivo principal\Reserva.py", line 103, in __init__
+    raise SistemaError("Reserva.__init__", str(e)) from e
+Excepciones.SistemaError: [ERR_SISTEMA] Error crítico en componente 'Reserva.__init__': [ERR_CALCULO] Error de cálculo: calcular_costo_con_iva: [ERR_CAPACIDAD_EXCEDIDA] Capacidad excedida para 'Sala Pequeña B': máximo=4, solicitado=20.
+
+[2026-05-11 21:45:51] [INFO    ] [GestorReservas] Proceso de creación de reserva finalizado
+[2026-05-11 21:45:51] [WARNING ] [Simulacion] ⚠ OP-13 Capacidad excedida capturada: [ERR_SISTEMA] Error crítico en componente 'GestorReservas.crear': [ERR_SISTEMA] Error crítico en componente 'Reserva.__init__': [ERR_CALCULO] Error de cálculo: calcular_costo_con_iva: [ERR_CAPACIDAD_EXCEDIDA] Capacidad excedida para 'Sala Pequeña B': máximo=4, solicitado=20.
+[2026-05-11 21:45:51] [WARNING ] [Simulacion] ⚠ OP-14 Descuento inválido capturado: [ERR_DESCUENTO] Error de cálculo: Descuento inválido: 150.0%. Debe estar entre 0% y 100%.
+[2026-05-11 21:45:51] [INFO    ] [Sistema] ═══ SIMULACIÓN COMPLETADA: 14 operaciones ═══
+[2026-05-11 21:45:52] [INFO    ] [UI] ✓ Sistema cargado — 14 operaciones simuladas correctamente.
+
+======================================================================
+  SESIÓN CERRADA: 2026-05-11 21:46:15
+======================================================================
+
